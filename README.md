@@ -13,7 +13,7 @@ I'm a **Full-stack developer & UI engineer** in Bengaluru, designing and buildin
 Music, football, and my hometown tend to find their way into what I make.
 
 <p>
-  <a href="https://www.namanbagdiya.tech/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" height="36" alt="Portfolio"></picture></a> &nbsp;
+  <a href="https://www.namanbagdiya.xyz/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" height="36" alt="Portfolio"></picture></a> &nbsp;
   <a href="https://www.glyphcode.studio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-glyphcode-dark.svg"><img src="assets/link-glyphcode-light.svg" height="36" alt="Glyphcode Studio"></picture></a> &nbsp;
   <a href="https://www.linkedin.com/in/namanbagdiya/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="36" alt="LinkedIn"></picture></a> &nbsp;
   <a href="https://monkeytype.com/profile/NamanOG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-monkeytype-dark.svg"><img src="assets/link-monkeytype-light.svg" height="36" alt="Monkeytype"></picture></a> &nbsp;
